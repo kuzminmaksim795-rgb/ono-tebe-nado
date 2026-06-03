@@ -1,0 +1,191 @@
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  max-width: 1100px;
+  min-height: 293px;
+  background-color: #fff;
+  align-items: center;
+  padding: 50px;
+  font-size: 18px;
+  font-family: Raleway, sans-serif;
+  font-weight: normal;
+}
+.header__menu {
+
+
+}
+.header__links-list {
+  display: flex;
+  list-style: circle;
+  gap: 37px;
+  
+}
+.header__links-list-item__main {
+  list-style: none;
+  
+}
+.header__link {
+}
+.header__link_active {
+  
+}
+.header__logo-image {
+  width: 148px;
+  height: 105px;
+}
+.header__address {
+  display: flex;
+  flex-direction: column;
+  max-width: 240px;
+  min-height: 98px;
+  justify-self: end;
+  align-items: flex-start;
+  gap: 4px;
+  font-style: normal;
+}
+.cover {
+  
+  width: 1100px;
+  min-height: 757px;
+  background-image: url(/ono-tebe-nado-fd/images/cover.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  
+}
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Полупрозрачный черный фон */
+ 
+}
+.cover__title {
+  /* min-height: 500px; */
+  width: 1000px;
+  height: 385px;
+  background-color:rgba(0, 255, 255, 0.5);
+  top: 165px;
+  left: 50px;
+  /* padding-top: 165px;
+  margin-left: 50px;
+  margin-right: 50px; */
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* justify-content: center;  */ 
+  /* gap: 20px; */
+  /* display: block; */
+ color: #fff;
+ font-size: 100px;
+ position:absolute;
+
+}
+
+
+.it {
+ /* align-self: flex-start; */
+ display: block;
+ text-align: start;
+ left: 20px;
+ /* bottom: 20px; */
+}
+.you {
+/* align-self: center; */
+display: block;
+text-align: center;
+/* bottom: 20px; */
+}
+.need {
+/* align-self: flex-end; */
+display: block;
+text-align: end;
+}
+.cover__description {
+  word-spacing: 10px;
+}
+.cover__description__text {
+}
+.cover__description__botton {
+}
+.lots {
+  width: 1052px;
+  height: 723px;
+}
+.lots__title {
+
+}
+.lots__list {
+ display: flex;
+ list-style: none;
+}
+.lots__list-item {
+  
+  width: 334px;
+  height: 596px;
+}
+.card-lot-01 {
+  background-image: url(/ono-tebe-nado-fd/images/card-lot-01.jpg);
+}
+.card-lot-02 {
+background-image: url(/ono-tebe-nado-fd/images/card-lot-02.jpg);
+}
+.card-lot-03 {
+  background-image: url(/ono-tebe-nado-fd/images/card-lot-03.jpg);
+}
+.lots__more {
+}
+.about {
+  width: 1052px;
+  height: 595px;
+}
+.logo__column {
+  display: flex;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%; 
+  background-color:black;
+}
+.about__logo-image {
+  width: 148px;
+  height: 114px;
+  margin: auto;
+
+}
+.about__column {
+  width: 693px;
+  height: 449spx;
+}
+.about__title {
+
+}
+.about__text {
+}
+.about__text-paragraph {
+}
+.footer {
+  width: 1100px;
+  height: 180px;
+}
+.footer__address {
+}
+.footer__menu {
+}
+.footer__links-list {
+}
+.footer__links-list-item {
+}
+.footer__link {
+}
+.footer__link_active {
+}
+.footer__social-list {
+}
+.footer__social-list-item {
+}
+.footer__social-link {
+}
+.footer__social-image {
+  width: 48px; 
+  height: 48px;
+}
+
