@@ -47,7 +47,7 @@
   
   width: 1100px;
   min-height: 757px;
-  background-image: url(/ono-tebe-nado-fd/images/cover.jpg);
+  background-image: url(/images/cover.jpg);
   background-position: center;
   background-size: cover;
   position: relative;
@@ -124,13 +124,13 @@ text-align: end;
   height: 596px;
 }
 .card-lot-01 {
-  background-image: url(/ono-tebe-nado-fd/images/card-lot-01.jpg);
+  background-image: url(/images/card-lot-01.jpg);
 }
 .card-lot-02 {
-background-image: url(/ono-tebe-nado-fd/images/card-lot-02.jpg);
+background-image: url(/images/card-lot-02.jpg);
 }
 .card-lot-03 {
-  background-image: url(/ono-tebe-nado-fd/images/card-lot-03.jpg);
+  background-image: url(/images/card-lot-03.jpg);
 }
 .lots__more {
 }
